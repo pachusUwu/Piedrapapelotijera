@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_usuario_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Presentación
 
 **Piedra, Papel o Tijera** es un juego de consola en el que competís contra la computadora. Cada partida se guarda automáticamente, así que podés cerrar el juego y, la próxima vez que lo abras, ver todas las partidas anteriores.

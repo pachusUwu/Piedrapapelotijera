@@ -4,6 +4,7 @@
    Archivo: src/main.cpp
    Actividad 7: Mini Juego Piedra, Papel o Tijera + Persistencia en Disco
    Estudiante: Ian Quiroga - 5to 3ra
+   GitHub: pachusUwu (nombre visible: IanQuiroga)
    ====================================================================
 */
 #include <iostream>

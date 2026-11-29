@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual técnico documenta la arquitectura del mini juego **Piedra, Papel o Tijera** con persistencia en disco: el modelo de datos, las funciones, el formato del archivo, la compilación y las pautas para extenderlo o adaptarlo al Proyecto Integrador Anual.

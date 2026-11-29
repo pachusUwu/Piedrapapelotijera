@@ -8,6 +8,8 @@ Mini juego de consola en C++ contra la IA. Cada partida se guarda en una estruct
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Compilar y ejecutar
 
 ```powershell
