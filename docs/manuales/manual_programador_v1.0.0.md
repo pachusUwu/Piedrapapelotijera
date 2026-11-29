@@ -27,7 +27,7 @@ Este manual técnico documenta la arquitectura del mini juego **Piedra, Papel o 
 piedrapapelotijera/
 ├── .gitattributes  ├── .gitignore  ├── LICENSE  ├── README.md
 ├── docs/
-│   ├── InformeEEST1_LPR2026_ACT07_G03_QuirogaLaudatiIglesias_Informe_v1.0.0.pdf
+│   ├── InformeEEST1_LPR2026_ACT07_QuirogaIan_Informe_v1.0.0.pdf
 │   ├── CHANGELOG.md
 │   └── manuales/ manual_programador_v1.0.0.(md|pdf), manual_usuario_v1.0.0.(md|pdf)
 ├── src/main.cpp

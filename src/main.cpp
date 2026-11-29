@@ -3,7 +3,7 @@
    Institución: E.E.S.T. N° 1 "Eduardo Ader" -- Vicente López
    Archivo: src/main.cpp
    Actividad 7: Mini Juego Piedra, Papel o Tijera + Persistencia en Disco
-   Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias
+   Estudiante: Ian Quiroga - 5to 3ra
    ====================================================================
 */
 #include <iostream>
@@ -44,7 +44,7 @@ int main() {
 
     cout << "=====================================================" << endl;
     cout << "  LPR 2026 - ACTIVIDAD 7: PIEDRA, PAPEL O TIJERA     " << endl;
-    cout << "  Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias" << endl;
+    cout << "  Estudiante: Ian Quiroga - 5to 3ra" << endl;
     cout << "=====================================================" << endl;
 
     do {

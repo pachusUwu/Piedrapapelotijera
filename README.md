@@ -2,15 +2,11 @@
 
 Mini juego de consola en C++ contra la IA. Cada partida se guarda en una estructura `Partida` y se escribe en disco (`data/historial_partidas.txt`), por lo que el historial se conserva al cerrar y volver a abrir el programa.
 
-**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Grupo G03 · Prof. Mansilla Muñoz York E.
+**E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-| Integrante | Rol |
-|---|---|
-| Ian Quiroga | Programación, validaciones y pruebas |
-| Santino Laudati | Informe APA v7, cuestionario y manual del usuario |
-| Dante Iglesias | Capturas de persistencia, manual del programador, CHANGELOG y Dual-Remote |
+Ian Quiroga – 5.º 3.ª
 
 ## Compilar y ejecutar
 
@@ -33,6 +29,6 @@ ifstream archivo("data/historial_partidas.txt");            // lee el historial
 
 ## Documentación
 
-- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT07_G03_QuirogaLaudatiIglesias_Informe_v1.0.0.pdf)
+- [Informe APA v7](docs/InformeEEST1_LPR2026_ACT07_QuirogaIan_Informe_v1.0.0.pdf)
 - [Manual del programador](docs/manuales/manual_programador_v1.0.0.md) · [Manual del usuario](docs/manuales/manual_usuario_v1.0.0.md)
 - [CHANGELOG](docs/CHANGELOG.md)
