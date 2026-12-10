@@ -17,6 +17,8 @@ salida: manual_usuario_v1.0.0.pdf
 
 # 2. Cómo iniciar el juego
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `piedrapapelotijera` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 1. Abrí la carpeta `piedrapapelotijera` en Visual Studio Code y abrí la terminal (**Ctrl + Ñ**).
 2. Compilá (solo la primera vez):
 

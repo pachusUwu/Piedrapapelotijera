@@ -84,6 +84,8 @@ id,jugador,eleccionJugador,eleccionIA,resultado
 
 # 7. Compilación y ejecución
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `piedrapapelotijera` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ -std=c++11 src/main.cpp -o src/piedrapapelotijera.exe
 .\src\piedrapapelotijera.exe
