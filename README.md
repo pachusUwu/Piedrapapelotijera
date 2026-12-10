@@ -27,7 +27,7 @@ ifstream archivo("data/historial_partidas.txt");            // lee el historial
 ## Repositorios
 
 - GitHub: https://github.com/pachusUwu/piedrapapelotijera
-- GitLab: https://gitlab.com/pachusUwu/piedrapapelotijera
+- GitLab: https://gitlab.com/pachusUwu/Piedrapapelotijera
 
 ## Documentación
 
